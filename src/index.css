@@ -1,0 +1,51 @@
+/* src/index.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0a0a0f;
+  color: #e8e6ff;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* TipTap editor styles */
+.ProseMirror {
+  outline: none;
+  min-height: 600px;
+  color: #e8e6ff;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.ProseMirror h1 { font-size: 2em; font-weight: 700; color: #f0eeff; margin: 1.2em 0 0.6em; }
+.ProseMirror h2 { font-size: 1.5em; font-weight: 600; color: #f0eeff; margin: 1em 0 0.5em; }
+.ProseMirror h3 { font-size: 1.2em; font-weight: 600; color: #f0eeff; margin: 0.8em 0 0.4em; }
+.ProseMirror p { margin-bottom: 0.8em; }
+.ProseMirror ul, .ProseMirror ol { padding-left: 1.5em; margin-bottom: 0.8em; }
+.ProseMirror li { margin-bottom: 0.3em; }
+.ProseMirror blockquote { border-left: 3px solid #7c6ff7; padding-left: 1em; color: #9d99c9; margin: 1em 0; font-style: italic; }
+.ProseMirror code { background: #1a1a2e; border-radius: 4px; padding: 0.1em 0.4em; font-family: 'Fira Code', monospace; font-size: 0.9em; color: #a78bfa; }
+.ProseMirror strong { color: #f0eeff; }
+.ProseMirror em { color: #c4c0f0; }
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #3a3a5a;
+  pointer-events: none;
+  float: left;
+  height: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #2e2e4e; border-radius: 3px; }
+
+/* Input focus */
+input:focus, textarea:focus {
+  border-color: #7c6ff7 !important;
+  box-shadow: 0 0 0 3px rgba(124, 111, 247, 0.15);
+}

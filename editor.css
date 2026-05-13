@@ -1,0 +1,109 @@
+/* DocVault — TipTap Editor Styles */
+
+.ProseMirror {
+  outline: none;
+  min-height: calc(100vh - 180px);
+  padding: 28px 32px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #e8e6ff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.ProseMirror h1 {
+  font-size: 2em;
+  font-weight: 700;
+  color: #f0eeff;
+  margin: 0.6em 0 0.3em;
+  letter-spacing: -1px;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #f0eeff;
+  margin: 0.6em 0 0.3em;
+}
+
+.ProseMirror h3 {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #e0deff;
+  margin: 0.5em 0 0.2em;
+}
+
+.ProseMirror p {
+  margin: 0.5em 0;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 1.8em;
+  margin: 0.5em 0;
+}
+
+.ProseMirror li {
+  margin: 0.3em 0;
+}
+
+.ProseMirror blockquote {
+  border-left: 3px solid #7c6ff7;
+  padding-left: 1.2em;
+  color: #9d99c9;
+  margin: 1em 0;
+  font-style: italic;
+}
+
+.ProseMirror pre {
+  background: #0d0d1a;
+  border: 1px solid #2e2e4e;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 14px;
+  overflow-x: auto;
+  color: #c8c4f0;
+  margin: 1em 0;
+}
+
+.ProseMirror code {
+  background: #1a1a2e;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 0.88em;
+  color: #a89df7;
+}
+
+.ProseMirror strong {
+  font-weight: 700;
+  color: #f0eeff;
+}
+
+.ProseMirror em {
+  color: #c8c4f0;
+}
+
+.ProseMirror s {
+  color: #7a7a9a;
+}
+
+.ProseMirror hr {
+  border: none;
+  border-top: 1px solid #2e2e4e;
+  margin: 1.5em 0;
+}
+
+/* Placeholder */
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #3a3a5a;
+  pointer-events: none;
+  float: left;
+  height: 0;
+}
+
+/* Selection */
+.ProseMirror ::selection {
+  background: #7c6ff740;
+}
